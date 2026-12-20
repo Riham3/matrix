@@ -65,3 +65,7 @@ The calculator is fully usable with a keyboard and screen reader. Every element 
 
 
 **NOTE:** Submit bug reports or request for features at: [Submit Feedback (opens in a new tab)](https://cigarettesprettysmokes.pages.dev/feedback/).
+
+<img width="1080" height="1317" alt="Screenshot_20261221-001125" src="https://github.com/user-attachments/assets/e6f1b2aa-03ae-4631-aeb9-5185d006fb35" />
+<img width="1080" height="1997" alt="Screenshot_20261221-000900~2" src="https://github.com/user-attachments/assets/96b955d0-6999-4e09-9017-574e7ba6666d" />
+
